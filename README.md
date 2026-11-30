@@ -1,6 +1,6 @@
 # Zita Nayra Ardini
 
-**Computer Science · Universitas Indonesia · Semester 4**  
+**Computer Science · Universitas Indonesia · Semester 5**  
 Backend & Systems Engineering · Cybersecurity Enthusiast
 
 ---
